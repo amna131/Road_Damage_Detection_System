@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# API keys and secrets
+.env
+
+# PyCharm settings
+.idea/
+
+# Uploaded images
+uploads/*
+
+# Original and prepared datasets
+dataset/*
+
+# Large trained model files
+models/*.pt
