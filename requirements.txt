@@ -1,0 +1,7 @@
+streamlit
+ultralytics
+pandas
+pillow
+google-genai
+scikit-learn
+fpdf2
