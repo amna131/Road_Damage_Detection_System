@@ -19,3 +19,4 @@ dataset/*
 
 # Large trained model files
 models/*.pt
+!models/road_damage_yolov8n_best.pt
