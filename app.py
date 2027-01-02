@@ -20,7 +20,7 @@ from guidelines import GUIDELINES
 # ---------------- CONFIGURATION ----------------
 
 GEMINI_MODEL = "gemini-3.5-flash-lite"
-MODEL_PATH = Path(__file__).parent / "models" / "road_damage_yolov8n_best.pt"
+MODEL_PATH = Path(__file__).parent / "models" / "road_damage_yolov8s.pt"
 
 st.set_page_config(
     page_title="Road Damage AI Dashboard",
@@ -269,7 +269,7 @@ st.sidebar.caption(
 st.sidebar.divider()
 
 st.sidebar.subheader("Model Information")
-st.sidebar.write("**Model:** YOLOv8n")
+st.sidebar.write("**Model:** YOLOv8s")
 st.sidebar.write("**Classes:** 7 road damage types")
 st.sidebar.write("**AI Assistant:** Gemini")
 st.sidebar.write("**Guidance:** RAG-based search")
@@ -555,7 +555,7 @@ if uploaded_file is not None:
 st.markdown("""
 <div class="footer">
     AI-Powered Road Damage Detection System<br>
-    YOLOv8n • Seven Damage Classes • Gemini AI • RAG Guidelines
+    YOLOv8s • Seven Damage Classes • Gemini AI • RAG Guidelines
     Academic Machine Learning Project
 </div>
 """, unsafe_allow_html=True)
